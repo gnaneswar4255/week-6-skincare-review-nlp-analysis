@@ -1,0 +1,7 @@
+measure,value
+Random Forest test accuracy,0.4219219219219219
+Random Forest test macro F1,0.2945859121395518
+Random Forest test weighted F1,0.4621986820563007
+Random Forest test macro recall,0.3146619127430184
+Cross-validation macro F1 mean,0.2822861158639664
+Cross-validation macro F1 standard deviation,0.006661769246645946

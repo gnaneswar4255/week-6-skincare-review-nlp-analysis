@@ -1,0 +1,13 @@
+feature,importance
+text_char_count,0.23860517924330452
+text_word_count,0.21702496706235855
+review_year,0.12884814588688628
+review_month,0.12146121602164082
+exclamation_count,0.09936013825399627
+verified_purchase_num,0.05316015907347153
+review_quarter,0.05017832397105164
+helpful_vote_log,0.047376949742807234
+has_helpful_vote_num,0.018658090276129934
+has_image_num,0.014550866663793805
+question_count,0.010775963804559351
+title_present_num,0.0
